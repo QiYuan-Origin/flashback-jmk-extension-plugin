@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "flashback-jmk-extension-plugin",
+  "version": "${version}",
+  "name": "Flashback jmk插件",
+  "description": "Flashback jmk extension plugin for Minecraft 1.21.11",
+  "contact": {
+    "sources": "https://github.com/QiYuan-Origin/flashback-jmk-extension-plugin"
+  },
+  "environment": "client",
+  "mixins": [
+    "flashback-jmk.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.140.2",
+    "flashback": "0.39.10"
+  },
+  "entrypoints": {
+    "client": [
+      "dev.jmk.flashback.FlashbackJmk"
+    ]
+  }
+}

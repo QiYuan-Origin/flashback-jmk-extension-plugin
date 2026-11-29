@@ -1,0 +1,18 @@
+{
+  "flashback_jmk.playback.spectator_smoothing": "Spectator camera smoothing",
+  "flashback_jmk.playback.sync_ui": "Sync recorded screens",
+  "flashback_jmk.playback.fullscreen": "Fullscreen playback (F1 to exit)",
+  "flashback_jmk.bookmark.title": "Timeline bookmark",
+  "flashback_jmk.bookmark.name": "Bookmark name",
+  "flashback_jmk.bookmark.save_failed": "Could not save the bookmark. Please try again.",
+  "flashback_jmk.playback.defaults": "Global Settings",
+  "flashback_jmk.playback.defaults_failed": "Could not save global settings. Try again.",
+  "flashback_jmk.bookmark.quick": "Quick Bookmark",
+  "flashback_jmk.bookmark.quick_name": "Bookmark",
+  "flashback_jmk.bookmark.custom": "Name Bookmark",
+  "flashback_jmk.bookmark.chat_format": "Type a name and a color in chat, for example Totem swap r. Colors are r red, b blue, g green, y yellow, p purple, w white, o orange, c cyan, k black.",
+  "flashback_jmk.bookmark.cancelled": "Bookmark cancelled.",
+  "flashback_jmk.bookmark.recording_required": "Start recording before adding a bookmark.",
+  "flashback_jmk.bookmark.added": "Added bookmark \"%s\".",
+  "flashback_jmk.bookmark.command_format": "Use //m name color, for example //m Totem swap r. Colors are r red, b blue, g green, y yellow, p purple, w white, o orange, c cyan, k black."
+}

@@ -1,0 +1,18 @@
+{
+  "flashback_jmk.playback.spectator_smoothing": "旁观者附身平滑",
+  "flashback_jmk.playback.sync_ui": "UI 使用同步",
+  "flashback_jmk.playback.fullscreen": "全屏播放(按下F1退出)",
+  "flashback_jmk.bookmark.title": "时间轴书签",
+  "flashback_jmk.bookmark.name": "书签名称",
+  "flashback_jmk.bookmark.save_failed": "无法保存书签，请重试。",
+  "flashback_jmk.playback.defaults": "全局设置",
+  "flashback_jmk.playback.defaults_failed": "无法保存全局设置，请重试。",
+  "flashback_jmk.bookmark.quick": "快捷书签",
+  "flashback_jmk.bookmark.quick_name": "书签",
+  "flashback_jmk.bookmark.custom": "自定义名字书签",
+  "flashback_jmk.bookmark.chat_format": "请在聊天中输入 名字 颜色，如「换图腾 r」。r 红、b 蓝、g 绿、y 黄、p 紫、w 白、o 橙、c 青、k 黑。",
+  "flashback_jmk.bookmark.cancelled": "已取消添加书签。",
+  "flashback_jmk.bookmark.recording_required": "开始录制后才能添加书签。",
+  "flashback_jmk.bookmark.added": "已添加书签「%s」。",
+  "flashback_jmk.bookmark.command_format": "用法：//m 名字 颜色，如「//m 换图腾 r」。r 红、b 蓝、g 绿、y 黄、p 紫、w 白、o 橙、c 青、k 黑。"
+}

@@ -1,0 +1,12 @@
+{
+  "flashback_jmk.session.open": "View Replays",
+  "flashback_jmk.session.return": "Return to Game",
+  "flashback_jmk.session.finish_recording": "Finish the current recording before opening a replay.",
+  "flashback_jmk.session.world_not_ready": "The current world is still loading. Open the replay again after it finishes.",
+  "flashback_jmk.session.load_failed": "The replay failed to load. Returned to the original game.",
+  "flashback_jmk.session.server_update": "A server update needed your game session. Returned to the original game.",
+  "flashback_jmk.session.buffer_limit": "Returned to the original game to apply a large number of server updates.",
+  "flashback_jmk.session.sync_chat": "Sync Server Chat",
+  "flashback_jmk.session.finish_recording_singleplayer": "Finish the current recording before opening singleplayer.",
+  "flashback_jmk.session.singleplayer_load_failed": "Could not load the singleplayer world. Returned to the original game."
+}

@@ -1,0 +1,10 @@
+{
+  "flashback_jmk.recording.notice": "未命名的replay！",
+  "flashback_jmk.recording.action": "点击Esc以编辑",
+  "flashback_jmk.recording.unnamed": "未命名上一个replay，无法录制",
+  "flashback_jmk.recording.in_replay": "回放播放期间无法录制",
+  "flashback_jmk.recording.name_required": "请为回放命名",
+  "flashback_jmk.recording.name_required_detail": "输入回放名称后再保存。",
+  "flashback_jmk.recording.save_failed": "回放保存失败",
+  "flashback_jmk.recording.save_failed_detail": "录制文件仍然保留。请检查保存位置和剩余空间后重试。"
+}

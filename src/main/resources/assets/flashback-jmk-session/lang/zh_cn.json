@@ -1,0 +1,12 @@
+{
+  "flashback_jmk.session.open": "查看回放",
+  "flashback_jmk.session.return": "返回原游戏",
+  "flashback_jmk.session.finish_recording": "请先结束当前录制，再打开回放。",
+  "flashback_jmk.session.world_not_ready": "当前世界还在加载，请稍后打开回放。",
+  "flashback_jmk.session.load_failed": "回放加载失败，已返回原游戏。",
+  "flashback_jmk.session.server_update": "服务器需要处理当前游戏状态，已返回原游戏。",
+  "flashback_jmk.session.buffer_limit": "服务器更新较多，已返回原游戏并同步更新。",
+  "flashback_jmk.session.sync_chat": "同步服务器聊天",
+  "flashback_jmk.session.finish_recording_singleplayer": "请先结束当前录制，再进入单人游戏。",
+  "flashback_jmk.session.singleplayer_load_failed": "单人存档加载失败，已返回原游戏。"
+}
